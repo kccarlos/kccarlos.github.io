@@ -17,6 +17,21 @@ export interface Project {
 // Newest first: the order I started building them in.
 export const projects: Project[] = [
   {
+    name: 'WukongMind',
+    logo: '/projects/wukongmind.png',
+    platform: 'iOS · iPadOS · Chrome',
+    github: 'https://github.com/kccarlos/WuKongMind',
+    // Neither version is in a store yet: TestFlight for iOS, build from source for Chrome.
+    install: [
+      { kind: 'link', label: 'Website', href: 'https://kccarlos.github.io/WuKongMind/' },
+      { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/t5RNVr7M' },
+      { kind: 'link', label: 'Chrome: build from source', href: 'https://github.com/kccarlos/WuKongMind/tree/main/Extension' },
+    ],
+    stack: ['Swift', 'SwiftUI', 'TypeScript', 'Manifest V3'],
+    description:
+      'Make any web page work your way: say what you want in one sentence and an AI agent reads and changes the page, keeping the change as a site script only if you approve it. A browser for iPhone and iPad, plus a Chrome side-panel extension.',
+  },
+  {
     name: 'herdr-sheepdog',
     logo: '/projects/herdr-sheepdog.png?v=2',
     platform: 'macOS · Linux · iOS',
@@ -45,34 +60,40 @@ export const projects: Project[] = [
       'Hold a hotkey, speak, and get finished text in any Mac app; on iPhone, dictate from the keyboard or the Action Button. Private on-device speech-to-text with optional AI actions.',
   },
   {
-    name: 'forumind',
+    name: 'Forumind',
     logo: '/projects/forumind.png',
     platform: 'iOS · iPadOS',
     github: 'https://github.com/kccarlos/forumind',
-    // Once the App Store review passes, replace the pending item with the App Store link.
+    // Not on the App Store yet: add its link here once it is live.
     install: [
+      { kind: 'link', label: 'Website', href: 'https://mobile.forumind.top/' },
       { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/XsfttG4P' },
-      { kind: 'pending', label: 'App Store: review in progress' },
     ],
     stack: ['Swift', 'SwiftUI', 'Foundation Models', 'CloudKit'],
     description:
-      'An AI reading companion for Discourse forums: summaries, chat, and "Ask the forum" answers with sources.',
+      'An AI reading companion for forums on iPhone and iPad: summaries, chat, and "Ask the forum" answers with sources, for Discourse, WordPress and Hacker News.',
   },
   {
-    name: 'DiscourseCopilot',
-    logo: '/projects/discoursecopilot.png',
-    platform: 'Chrome',
+    name: 'Forumind',
+    logo: '/projects/forumind-extension.png',
+    platform: 'Chrome · Edge',
     github: 'https://github.com/kccarlos/DiscourseCopilot',
     install: [
+      { kind: 'link', label: 'Website', href: 'https://forumind.top/' },
       {
         kind: 'link',
         label: 'Chrome Web Store',
         href: 'https://chromewebstore.google.com/detail/discoursecopilot/dpngnaiiofobfjleabbhnfmdflddnhac',
       },
+      {
+        kind: 'link',
+        label: 'Edge Add-ons',
+        href: 'https://microsoftedge.microsoft.com/addons/detail/cjbpgigbkfdcgdmlpifklpoklpnbkhmp',
+      },
     ],
     stack: ['JavaScript', 'Manifest V3'],
     description:
-      'AI summaries, follow-up chat and a cited research copilot for any Discourse forum, in a Chrome side panel. Bring your own AI provider.',
+      'Forumind in your desktop browser (formerly DiscourseCopilot): AI summaries, follow-up chat and a cited research copilot in a side panel, for Discourse, WordPress, Reddit and Hacker News. Bring your own AI provider.',
   },
   {
     name: 'delphicourier',
