@@ -14,8 +14,21 @@ export interface Project {
   status?: string;
 }
 
-// Newest first: the order I started building them in.
+// herdr-sheepdog first; the rest newest first, the order I started building them in.
 export const projects: Project[] = [
+  {
+    name: 'herdr-sheepdog',
+    logo: '/projects/herdr-sheepdog.png?v=2',
+    platform: 'macOS · Linux · iOS',
+    github: 'https://github.com/kccarlos/herdr-sheepdog',
+    install: [
+      { kind: 'copy', label: 'herdr plugin', command: 'herdr plugin install kccarlos/herdr-sheepdog' },
+      { kind: 'copy', label: 'brew install', command: 'brew install kccarlos/tap/sheepdog' },
+      { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/bjCaFYgK' },
+    ],
+    stack: ['Go', 'Swift', 'JavaScript'],
+    description: 'Manage your herdr coding agents by voice, hands-free: hear who is stuck, approve with a word, ask what broke. A voice-first agent harness with an iPhone companion app.',
+  },
   {
     name: 'WukongMind',
     logo: '/projects/wukongmind.png',
@@ -30,19 +43,6 @@ export const projects: Project[] = [
     stack: ['Swift', 'SwiftUI', 'TypeScript', 'Manifest V3'],
     description:
       'Make any web page work your way: say what you want in one sentence and an AI agent reads and changes the page, keeping the change as a site script only if you approve it. A browser for iPhone and iPad, plus a Chrome side-panel extension.',
-  },
-  {
-    name: 'herdr-sheepdog',
-    logo: '/projects/herdr-sheepdog.png?v=2',
-    platform: 'macOS · Linux · iOS',
-    github: 'https://github.com/kccarlos/herdr-sheepdog',
-    install: [
-      { kind: 'copy', label: 'herdr plugin', command: 'herdr plugin install kccarlos/herdr-sheepdog' },
-      { kind: 'copy', label: 'brew install', command: 'brew install kccarlos/tap/sheepdog' },
-      { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/bjCaFYgK' },
-    ],
-    stack: ['Go', 'Swift', 'JavaScript'],
-    description: 'Manage your herdr coding agents by voice, hands-free: hear who is stuck, approve with a word, ask what broke. A voice-first agent harness with an iPhone companion app.',
   },
   {
     name: 'KVoice',
