@@ -18,7 +18,7 @@ This article discusses
 
 <!--more-->
 
-If you want the code, go to [this repo](https://github.com/kccarlos/googlexssgame). So let's dive in!
+So let's dive in!
 
 ## Preface Unable to Advance to Level 2
 
