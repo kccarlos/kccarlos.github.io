@@ -14,8 +14,22 @@ export interface Project {
   status?: string;
 }
 
-// Newest first: the order I started building them in.
+// Sheepdog first, then newest first: the order I started building them in.
 export const projects: Project[] = [
+  {
+    name: 'herdr-sheepdog',
+    logo: '/projects/herdr-sheepdog.png?v=2',
+    platform: 'macOS · Linux · iOS · Web',
+    github: 'https://github.com/kccarlos/herdr-sheepdog',
+    install: [
+      { kind: 'link', label: 'Website', href: 'https://sheepdog.top/' },
+      { kind: 'copy', label: 'herdr plugin', command: 'herdr plugin install kccarlos/herdr-sheepdog' },
+      { kind: 'copy', label: 'brew install', command: 'brew install kccarlos/tap/sheepdog' },
+      { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/bjCaFYgK' },
+    ],
+    stack: ['Go', 'Swift', 'JavaScript'],
+    description: 'Manage your herdr coding agents by voice: hear who needs you and what finished, then answer by speaking or with a tap, from your iPhone, your Mac or a browser. Start without an AI key and add a voice later, or let your AI assistant hand over a plan for your agents to build.',
+  },
   {
     name: 'WukongMind',
     logo: '/projects/wukongmind.png',
@@ -30,20 +44,6 @@ export const projects: Project[] = [
     stack: ['Swift', 'SwiftUI', 'TypeScript', 'Manifest V3'],
     description:
       'Make any web page work your way: say what you want in one sentence and an AI agent reads and changes the page, keeping the change as a site script only if you approve it. A browser for iPhone and iPad, plus a Chrome side-panel extension.',
-  },
-  {
-    name: 'herdr-sheepdog',
-    logo: '/projects/herdr-sheepdog.png?v=2',
-    platform: 'macOS · Linux · iOS · Web',
-    github: 'https://github.com/kccarlos/herdr-sheepdog',
-    install: [
-      { kind: 'link', label: 'Website', href: 'https://sheepdog.top/' },
-      { kind: 'copy', label: 'herdr plugin', command: 'herdr plugin install kccarlos/herdr-sheepdog' },
-      { kind: 'copy', label: 'brew install', command: 'brew install kccarlos/tap/sheepdog' },
-      { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/bjCaFYgK' },
-    ],
-    stack: ['Go', 'Swift', 'JavaScript'],
-    description: 'Manage your herdr coding agents by voice: hear who needs you and what finished, then answer by speaking or with a tap, from your iPhone, your Mac or a browser. Start without an AI key and add a voice later, or let your AI assistant hand over a plan for your agents to build.',
   },
   {
     name: 'KVoice',
