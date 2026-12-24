@@ -34,15 +34,16 @@ export const projects: Project[] = [
   {
     name: 'herdr-sheepdog',
     logo: '/projects/herdr-sheepdog.png?v=2',
-    platform: 'macOS · Linux · iOS',
+    platform: 'macOS · Linux · iOS · Web',
     github: 'https://github.com/kccarlos/herdr-sheepdog',
     install: [
+      { kind: 'link', label: 'Website', href: 'https://sheepdog.top/' },
       { kind: 'copy', label: 'herdr plugin', command: 'herdr plugin install kccarlos/herdr-sheepdog' },
       { kind: 'copy', label: 'brew install', command: 'brew install kccarlos/tap/sheepdog' },
       { kind: 'link', label: 'iOS TestFlight', href: 'https://testflight.apple.com/join/bjCaFYgK' },
     ],
     stack: ['Go', 'Swift', 'JavaScript'],
-    description: 'Manage your herdr coding agents by voice, hands-free: hear who is stuck, approve with a word, ask what broke. A voice-first agent harness with an iPhone companion app.',
+    description: 'Manage your herdr coding agents by voice: hear who needs you and what finished, then answer by speaking or with a tap, from your iPhone, your Mac or a browser. Start without an AI key and add a voice later, or let your AI assistant hand over a plan for your agents to build.',
   },
   {
     name: 'KVoice',
